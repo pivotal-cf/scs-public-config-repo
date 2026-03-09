@@ -1,0 +1,20 @@
+flags:
+  theme:
+    state: ENABLED
+    variants:
+      light-theme: white
+      green-theme: green
+      blue-theme: blue
+    defaultVariant: light-theme
+  beta-disahes:
+    state: ENABLED
+    variants:
+      "on": true
+      "off": false
+    targeting:
+      if:
+        - ends_with:
+            - var: email
+            - "@kitchen.staff"
+        - "on"
+        - "off"
