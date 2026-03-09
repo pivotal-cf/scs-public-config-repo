@@ -11,6 +11,7 @@ flags:
     variants:
       "on": true
       "off": false
+    defaultVariant: "off"
     targeting:
       if:
         - ends_with:
