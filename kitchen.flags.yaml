@@ -6,7 +6,7 @@ flags:
       green-theme: green
       blue-theme: blue
     defaultVariant: light-theme
-  beta-disahes:
+  beta-dishes:
     state: ENABLED
     variants:
       "on": true
