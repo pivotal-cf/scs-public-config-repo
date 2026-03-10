@@ -14,8 +14,10 @@ flags:
     defaultVariant: "off"
     targeting:
       if:
-        - ends_with:
+        - in:
             - var: email
-            - "@kitchen.staff"
+            - - "test@test.com"
+              - "user@example.com"
+              - "1234@example.org"
         - "on"
         - "off"
