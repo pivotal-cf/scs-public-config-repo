@@ -21,3 +21,18 @@ flags:
               - "1234@example.org"
         - "on"
         - "off"
+  price-tier:
+    state: ENABLED
+    variants:
+      "standard": "standard"
+      "reduced": "reduced"
+    defaultVariant: "standard"
+    targeting:
+      fractional:
+        - cat:
+            - var: "$flagd.flagKey"
+            - var: trackingId
+        - - reduced
+          - 20
+        - - standard
+          - 80
