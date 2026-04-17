@@ -24,15 +24,18 @@ flags:
   price-tier:
     state: ENABLED
     variants:
-      "standard": "standard"
-      "reduced": "reduced"
+      "standard": 0
+      "tier-1": 5
+      "tier-2": 10
     defaultVariant: "standard"
     targeting:
       fractional:
         - cat:
             - var: "$flagd.flagKey"
             - var: trackingId
-        - - reduced
-          - 20
         - - standard
-          - 80
+          - 70
+        - - tier-1
+          - 20
+        - - tier-2
+          - 10
