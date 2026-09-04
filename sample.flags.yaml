@@ -1,0 +1,21 @@
+flags:
+  theme:
+    state: ENABLED
+    variants:
+      light-theme: white
+      green-theme: green
+      blue-theme: blue
+    defaultVariant: light-theme
+  beta-dishes:
+    state: ENABLED
+    variants:
+      "on": true
+      "off": false
+    defaultVariant: "off"
+    targeting:
+      if:
+        - in:
+            - var: email
+            - - "test@test.com"
+        - "on"
+        - "off"

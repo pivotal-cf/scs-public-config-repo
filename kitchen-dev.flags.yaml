@@ -1,8 +1,0 @@
-flags:
-  theme:
-    state: ENABLED
-    variants:
-      light-theme: white
-      green-theme: green
-      blue-theme: blue
-    defaultVariant: green-theme
